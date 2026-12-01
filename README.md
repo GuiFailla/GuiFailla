@@ -39,7 +39,7 @@
 
 ### 📫 Contato
 
-- 💼 LinkedIn: [Meu LinkedIn](www.linkedin.com/in/guilherme-kozikoski-failla-600593237)
+- 💼 LinkedIn: [www.linkedin.com/in/guilherme-kozikoski-failla-600593237]
 - 📧 Email: guilhermekfailla@gmail.com
 
 ---
